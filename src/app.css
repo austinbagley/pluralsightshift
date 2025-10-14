@@ -1,2 +1,10 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+@theme inline {
+	--color-primary-pink: #ff1675;
+}
+
+:global(body) {
+	@apply min-h-screen bg-white text-slate-900;
+}
