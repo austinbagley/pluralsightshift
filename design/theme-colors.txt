@@ -1,0 +1,9 @@
+'primary-pink': #ff1675;
+'primary-inky-blue': #130f25;
+'primary-light-grey': #f7f5f4;
+'secondary-lime': #cfff6e;
+'secondary-blue': #2aecfa;
+'secondary-green': #40ffbf;
+
+
+
