@@ -11,9 +11,9 @@
 		<nav class="flex flex-col gap-4 sm:flex-row">
 			<a
 				class="rounded-full bg-primary-pink px-8 py-3 text-base font-semibold text-white shadow-sm transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-pink"
-				href="/courses"
-			>git
-				Courses
+				href="/consultations"
+			>
+				1:1 Consultations
 			</a>
 			<a
 				class="rounded-full bg-primary-pink px-8 py-3 text-base font-semibold text-white shadow-sm transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-pink"
