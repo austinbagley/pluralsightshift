@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/consultations/:path*",
+      "destination": "https://shift-value-scheduler.vercel.app/consultations/:path*"
+    },
+    {
+      "source": "/lens/:path*",
+      "destination": "https://lens-app.vercel.app/lens/:path*"
+    }
+  ]
+}

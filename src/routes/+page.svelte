@@ -2,7 +2,7 @@
 	<section class="flex min-h-screen flex-col items-center justify-center gap-8 px-6 py-16 text-center">
 		<img
 			alt="Shift logo"
-			class="w-56 max-w-full drop-shadow-sm"
+			class="w-124 max-w-full drop-shadow-sm"
 			height="224"
 			loading="lazy"
 			src="/images/shift-logo.png"
@@ -12,7 +12,7 @@
 			<a
 				class="rounded-full bg-primary-pink px-8 py-3 text-base font-semibold text-white shadow-sm transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-pink"
 				href="/courses"
-			>
+			>git
 				Courses
 			</a>
 			<a
